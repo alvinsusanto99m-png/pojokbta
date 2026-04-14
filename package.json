@@ -1,7 +1,12 @@
 {
-  "name": "nextn",
+  "name": "pojokbta",
   "version": "0.1.0",
   "private": true,
+  "description": "Portal berita modern Pojok BTA dengan fitur AI suggestion.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/alvinsusanto99m-png/pojokbta.git"
+  },
   "scripts": {
     "dev": "next dev --turbopack -p 9002",
     "genkit:dev": "genkit start -- tsx src/ai/dev.ts",
